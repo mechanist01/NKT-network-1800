@@ -1,0 +1,5 @@
+{
+  "name": "3D Muscle Network Graph",
+  "description": "An interactive 3D network graph visualizing the relationships between overworking and underworking muscles based on Neurokinetic Therapy (NKT) principles. Explore connections, search for specific muscles, and view detailed relationship information.",
+  "requestFramePermissions": []
+}
